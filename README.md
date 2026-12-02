@@ -50,3 +50,16 @@ npm run render
 ```
 
 The rendered video will be written to `out/finqube-showcase.mp4`.
+
+## Sound Design (CC0 Assets)
+
+All background music and UI/transition sound effects in `public/audio/` are sourced from [Freesound](https://freesound.org/) under the **CC0 1.0 Public Domain** license:
+
+- `bgm-city.mp3` — Freesound `513827` (*city-loop.mp3*, upbeat electronic loop)
+- `pop.mp3` — Freesound `447910` (*Plop!*)
+- `pop-soft.mp3` — Freesound `824189` (*Pop in sfx*)
+- `swoosh.mp3` — Freesound `419341` (*Swoosh.ogg*)
+- `whoosh-light.mp3` — Freesound `701104` (*Whoosh stereo light (transition)*)
+- `chime.mp3` — Freesound `380482` (*Chime Notification*)
+- `click.mp3` — Freesound `448086` (*Normal click*)
+

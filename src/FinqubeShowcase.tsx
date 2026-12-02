@@ -1,5 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Sequence} from 'remotion';
+import {SoundTrack} from './components/SoundTrack';
 import {
   DarkDashboardScene,
   FunnelScene,
@@ -23,6 +24,7 @@ import {SCENES} from './theme';
 export const FinqubeShowcase: React.FC = () => {
   return (
     <AbsoluteFill style={{backgroundColor: '#FAFFF5'}}>
+      <SoundTrack />
       <Sequence from={SCENES.hook.from} durationInFrames={SCENES.hook.duration}>
         <HookScene />
       </Sequence>
